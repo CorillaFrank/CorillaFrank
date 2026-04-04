@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="video/ezgif-38328122f431434a.gif" width="800px" />
-</div>
+<p align="center">
+  <img src="video/ezgif-38328122f431434a.gif" width="800" alt="GIF" />
+</p>
 
 # 🐊 You can't improve until, you make mistakes 🐊
 
