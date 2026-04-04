@@ -10,21 +10,11 @@
 ![GitHub stars](https://img.shields.io/github/stars/CorillaFrank/CorillaFrank?style=for-the-badge&label=Stars&color=red)
 ![GitHub forks](https://img.shields.io/github/forks/CorillaFrank/CorillaFrank?style=for-the-badge&label=Forks&color=red)
 
-
-
-
 ---
 
-## 📊 Estadísticas
 
-![CorillaFrank's GitHub Stats](https://github-readme-stats.vercel.app/api?username=CorillaFrank&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CorillaFrank&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 🎵 let music =['Tropical'];
-
+## 🎵 let music =['-'];
 [![Spotify - Tropical](https://img.shields.io/badge/Spotify-Tropical-red?style=for-the-badge&logo=spotify)](https://open.spotify.com/playlist/611zd3IUJt3Mp4HkbBrn4W?si=_New8ZjMQ5C-nqq5ub7IlA)
 
 ---
+[![Spotify - AA](https://img.shields.io/badge/Spotify-AA-red?style=for-the-badge&logo=spotify)](https://open.spotify.com/playlist/6lvHVRBY6bExYo2SfP9AP8?si=l1Ge5FQPTMKT-Gah5g6bsQ)
