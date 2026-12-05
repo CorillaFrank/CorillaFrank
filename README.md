@@ -49,7 +49,10 @@
 <img src="https://readme-typing-svg.demolab.com?font=Caladea&weight=700&size=24&color=FF2A2A&center=true&width=500&height=40&lines=Avance+diario" />
 
 <img src="https://ghchart.rshah.org/ff0000/CorillaFrank" width="90%" alt="Contribuciones" />
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CorillaFrank/CorillaFrank/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/CorillaFrank/CorillaFrank/output/pacman-contribution-graph.svg" width="90%">
+</picture>
 <br><br>
 
 <img src="https://streak-stats.demolab.com?user=CorillaFrank&theme=dark&background=0d1117&ring=ff0000&fire=ff2a2a&currStreakLabel=ff2a2a&hide_border=true" />
