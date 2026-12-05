@@ -48,7 +48,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Caladea&weight=700&size=24&color=FF2A2A&center=true&width=500&height=40&lines=Avance+diario" />
 
-<img src="https://ghchart.rshah.org/ff0000/CorillaFrank" width="90%" alt="Contribuciones" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CorillaFrank/CorillaFrank/output/pacman-contribution-graph-dark.svg">
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/CorillaFrank/CorillaFrank/output/pacman-contribution-graph.svg" width="90%">

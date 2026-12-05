@@ -20,6 +20,24 @@ jobs:
         uses: abozanona/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
+          games: "pacman"
+
+      # Recolorea el SVG de verde a la paleta negro/rojo del perfil
+      - name: Recolor SVG to red theme
+        run: |
+          for f in dist/pacman-contribution-graph-dark.svg; do
+            echo "Colores originales en $f:"
+            grep -oiE '#[0-9a-f]{6}' "$f" | sort | uniq -c | sort -rn
+            sed -i \
+              -e 's/#01311f/#5c0000/Ig' \
+              -e 's/#034525/#990000/Ig' \
+              -e 's/#0f6d31/#cc0000/Ig' \
+              -e 's/#00c647/#ff2a2a/Ig' \
+              -e 's/#161b22/#1c1213/Ig' \
+              "$f"
+          done
+          # La versión clara usa el mismo SVG oscuro, así todo queda negro/rojo
+          cp dist/pacman-contribution-graph-dark.svg dist/pacman-contribution-graph.svg
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
